@@ -1,0 +1,11 @@
+# Tolak akses langsung ke file PHP di folder ini
+<FilesMatch "\.php$">
+    Order Deny,Allow
+    Deny from all
+</FilesMatch>
+
+# Izinkan hanya file gambar
+<FilesMatch "\.(jpg|jpeg|png|gif|webp)$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>
